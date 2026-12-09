@@ -14,7 +14,7 @@
 - 可选的 CloudWatch Observability add-on（`monitoring_enabled`）
 - 远程 state 存在 S3，使用原生锁（`use_lockfile`，不需要 DynamoDB 表）
 
-姊妹仓库：[terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws)（不用 EKS，手动搭建同样的集群）。
+姊妹仓库：[terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) (AKS) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) (GKE) · [alicloud-ack-terraform](https://github.com/lai3d/alicloud-ack-terraform) (ACK) · [tencentcloud-tke-terraform](https://github.com/lai3d/tencentcloud-tke-terraform) (TKE) · [digitalocean-doks-terraform](https://github.com/lai3d/digitalocean-doks-terraform) (DOKS) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws) （自建，不用 EKS）。
 
 ## 目录结构
 
