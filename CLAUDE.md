@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Two Terraform root modules for a basic Amazon EKS cluster, written with plain `aws_*` resources (deliberately no `terraform-aws-modules`, to mirror the sibling repos `terraform-azure-aks` and `gcp-gke-terraform`). AWS provider `~> 6.0`.
+Two Terraform root modules for a basic Amazon EKS cluster, written with plain `aws_*` resources (deliberately no `terraform-aws-modules`, to mirror the sibling repos `azure-aks-terraform` and `gcp-gke-terraform`). AWS provider `~> 6.0`.
 
 - `bootstrap/` — S3 state bucket. Local state, `prevent_destroy`. Never manage the bucket from `terraform/`.
 - `terraform/` — VPC, IAM, EKS, node group, add-ons. S3 backend (partial config; `bucket`/`region` in gitignored `terraform/backend.hcl`), native locking via `use_lockfile` (needs Terraform >= 1.10).
