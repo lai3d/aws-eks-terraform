@@ -1,0 +1,15 @@
+# Copy to terraform.tfvars and adjust.
+region             = "ap-southeast-1"
+cluster_name       = "demo-eks"
+instance_types     = ["t3.medium"]
+capacity_type      = "ON_DEMAND"
+node_min_size      = 1
+node_desired_size  = 2
+node_max_size      = 3
+monitoring_enabled = false
+
+# Restrict the public API endpoint to your IP:
+# api_public_cidrs = ["203.0.113.10/32"]
+
+# Extra cluster admins (the identity that runs apply is always admin):
+# admin_principal_arns = ["arn:aws:iam::123456789012:role/Admin"]
